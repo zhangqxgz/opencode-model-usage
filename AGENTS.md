@@ -5,6 +5,7 @@
 OpenCode V2 TUI 插件，在会话右侧栏显示每个模型今日/本周/本月的 token 与费用；点击卡片或模型行打开 session panel 查看明细。
 
 - 目录：`/mnt/c/dev/code/opencode-model-usage`（Windows: `C:\dev\code\opencode-model-usage`）
+- GitHub（公开，MIT）：https://github.com/zhangqxgz/opencode-model-usage（v0.1.0 Release 含 source zip）
 - 类型：**TUI-only 插件**，没有 server 部分
 - 加载：`~/.config/opencode/cli.json` → `plugins` 数组加入本目录绝对路径
 - 数据：只读 `~/.local/share/opencode/opencode.db`，不发网络请求、不改数据库

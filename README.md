@@ -44,6 +44,8 @@ git clone https://github.com/zhangqxgz/opencode-model-usage.git "$env:USERPROFIL
 
 > WSL 里的 TUI 要克隆到 WSL 路径；Windows 原生 OpenCode 要克隆到 Windows 路径。不要把 WSL 路径写进 Windows 版的 `cli.json`（反之亦然）。
 
+没有 git 的话，也可以从 [Releases](https://github.com/zhangqxgz/opencode-model-usage/releases) 下载 `opencode-model-usage-v0.1.0.zip`，解压到同一目录（zip 内是 `opencode-model-usage/`），然后把它的绝对路径加入下面的 `cli.json`。
+
 ### 2. 加到 cli.json
 
 编辑 `~/.config/opencode/cli.json`，把插件的**绝对路径**加到 `plugins`：
