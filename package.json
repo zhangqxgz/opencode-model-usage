@@ -1,0 +1,31 @@
+{
+  "name": "opencode-model-usage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode V2 TUI plugin: per-model token and cost usage for today, this week and this month in the session sidebar",
+  "exports": {
+    "./tui": "./src/tui.tsx"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "model-usage",
+    "tokens",
+    "cost"
+  ],
+  "author": "zhangqxgz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhangqxgz/opencode-model-usage.git"
+  },
+  "homepage": "https://github.com/zhangqxgz/opencode-model-usage#readme",
+  "bugs": {
+    "url": "https://github.com/zhangqxgz/opencode-model-usage/issues"
+  }
+}
